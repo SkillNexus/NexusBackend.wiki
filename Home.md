@@ -1,6 +1,7 @@
 # Welcome to the NexusBackend wiki!
 
 ## Jump into the Vision of the app
+[Vision ](https://github.com/SkillNexus/NexusBackend/wiki/Vision)
 
 ## Jump into the detail architecture
 [Detail Architecture](https://github.com/SkillNexus/NexusBackend/wiki/Detail-architecture-backend)
