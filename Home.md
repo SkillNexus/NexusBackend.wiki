@@ -8,3 +8,6 @@
 
 ## Diagram
 ### [MCD](https://github.com/SkillNexus/NexusBackend/wiki/MCD-(First-phase))
+
+## Security
+[Oauth2](https://github.com/SkillNexus/NexusBackend/wiki/OAuth2)
