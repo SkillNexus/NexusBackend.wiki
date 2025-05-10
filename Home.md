@@ -10,5 +10,6 @@
 ### [MCD](https://github.com/SkillNexus/NexusBackend/wiki/MCD-(First-phase))
 
 ## Security
-[Oauth2](https://github.com/SkillNexus/NexusBackend/wiki/OAuth2)
-[Keycloack setup](https://github.com/SkillNexus/NexusBackend/wiki/Keycloack-setup)
+- [Oauth2](https://github.com/SkillNexus/NexusBackend/wiki/OAuth2)
+- [Keycloack setup](https://github.com/SkillNexus/NexusBackend/wiki/Keycloack-setup)
+- [Keycloack Workflow](https://github.com/SkillNexus/NexusBackend/wiki/Keycloack-workflow)
