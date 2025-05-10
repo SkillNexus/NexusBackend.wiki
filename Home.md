@@ -11,3 +11,4 @@
 
 ## Security
 [Oauth2](https://github.com/SkillNexus/NexusBackend/wiki/OAuth2)
+[Keycloack setup](https://github.com/SkillNexus/NexusBackend/wiki/Keycloack-setup)
