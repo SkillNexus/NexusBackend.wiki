@@ -13,3 +13,4 @@
 - [Oauth2](https://github.com/SkillNexus/NexusBackend/wiki/OAuth2)
 - [Keycloack setup](https://github.com/SkillNexus/NexusBackend/wiki/Keycloack-setup)
 - [Keycloack Workflow](https://github.com/SkillNexus/NexusBackend/wiki/Keycloack-workflow)
+- [PCKE et S256](https://github.com/SkillNexus/NexusBackend/wiki/PCKE-%E2%80%90-256-avec-Keycloack)
