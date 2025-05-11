@@ -151,6 +151,13 @@ IMPORTANT: veillez à ce que le champ "scope" soit vide
 Dans la section "Authorization" dans Postman en remontant en haut vous verrez que votre token à était générez. 
 Vous pouvez maintenant l'utilser pour toutes les autres requetes de votre api-gateway.
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------
+# Implémentation dans le service USER
+
+### Intro:
+Comme vous utilisez Keycloak comme authentification provider, vous n'aurez pas besoin d'utiliser votre service user comme service d'authentification. Voyez Keycloack comme une extension du service user. Ce que nous voulons donc c'est synchroniser Keycloack avec notre service User( le service qui gère l'inscription et connexion d'un utilisateur).
+(Pour mieux comprendre cette partie j'invite à regarder cette [video](https://youtu.be/_FdKTSFnWeg?si=lF2L5Tdc0KlXm0kk&t=26130)
 
 
 
