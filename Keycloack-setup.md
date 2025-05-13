@@ -153,23 +153,53 @@ Vous pouvez maintenant l'utilser pour toutes les autres requetes de votre api-ga
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------------------------------
-# Implémentation dans le service USER
+# Comment tester la création d'un user dans keycloack
 
-### Intro:
-Comme vous utilisez Keycloak comme authentification provider, vous n'aurez pas besoin d'utiliser votre service user comme service d'authentification. Voyez Keycloack comme une extension du service user. Ce que nous voulons donc c'est synchroniser Keycloack avec notre service User( le service qui gère l'inscription et connexion d'un utilisateur).
-
-(**Pour mieux comprendre cette partie** j'invite à regarder cette [video](https://youtu.be/_FdKTSFnWeg?si=lF2L5Tdc0KlXm0kk&t=26130)
+**Intro **: On a pu s'authentifier après avoir injecté un user depuis l'adin Keycloak mais on aimerai pouvoir créer un user via un formulaire.
 
 
+## Étape 1 : Configuration
+
+- Dans votre dashboard admin keycloak, allez dans "Realm Settings" dans la nav-bar aller dans "Login" et coché "User registration"
+<img width="914" alt="Capture d’écran 2025-05-14 à 00 26 11" src="https://github.com/user-attachments/assets/4801e35a-825f-4309-b837-d81125d05530" />
+
+
+- Votre configuration est déjà terminé !! Place aux tests
+
+
+## Étape 2 : Test
+
+- Pour ce faire rentrer l'url : http://localhost:8181/realms/<le nom de votre realms> :
+<img width="1630" alt="Capture d’écran 2025-05-14 à 00 21 35" src="https://github.com/user-attachments/assets/f0d2fc8f-53fb-4d25-b80c-2cc31a3813fb" />
+
+- Puis rentrer ce lien : 
+
+<img width="582" alt="Capture d’écran 2025-05-14 à 00 22 15" src="https://github.com/user-attachments/assets/bed1b540-2615-4465-99ac-3d03a79733f0" />
 
 
 
+- Vous devriez voir ce formulaire 
 
 
+<img width="1056" alt="Capture d’écran 2025-05-14 à 00 22 51" src="https://github.com/user-attachments/assets/ac186162-90f1-4e68-bfb4-0f56e7519907" />
+
+- Cliquer sur register et rentrer les informations dans les champs 
+
+<img width="765" alt="Capture d’écran 2025-05-14 à 00 28 35" src="https://github.com/user-attachments/assets/1e394957-56a1-4b83-9564-3fa7ab5d4989" />
 
 
+- Une fois crée, vous devriez voir cela : 
+
+<img width="1570" alt="Capture d’écran 2025-05-14 à 00 28 58" src="https://github.com/user-attachments/assets/d86fbf82-0ff8-4386-bad3-1b237cbdf740" />
 
 
+- Cliquez sur **"Save"** et retourner dans votre dashboard admin et dans la side bar cliquez sur "User" et vérifier si il est bien présent:
+
+
+<img width="1294" alt="Capture d’écran 2025-05-14 à 00 31 01" src="https://github.com/user-attachments/assets/4f96f1c8-742b-4a07-b57d-943cd701b405" />
+
+
+- Toto est bien présent et enregistré dans keycloak
 
 
 
